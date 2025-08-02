@@ -1,6 +1,6 @@
 # Rickbait
 
-**AI-powered clickbait generator.**
+**AI-powered clickbait generator for YouTube content creators.**
 
 ## Features
 
