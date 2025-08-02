@@ -75,6 +75,9 @@ importers:
       png-to-ico:
         specifier: ^2.1.8
         version: 2.1.8
+      prettier:
+        specifier: ^3.6.2
+        version: 3.6.2
       tailwindcss:
         specifier: ^4.1.11
         version: 4.1.11
