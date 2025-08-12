@@ -1,10 +1,11 @@
 import type { Route } from "./+types/_index";
 import { $aicon } from "~/util/aicons";
 
+// biome-ignore lint/correctness/noEmptyPattern: <no reason>
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "Rickbait" },
-    { name: "description", content: "Welcome to Rickbait!" },
+    { title: "ImpStack" },
+    { name: "description", content: "Welcome to ImpStack!" },
   ];
 }
 
@@ -17,10 +18,10 @@ export default function Home({ loaderData }: Route.ComponentProps) {
     <div>
       <img
         src={$aicon("/images/rickbait-300.webp")}
-        alt="Rickbait"
+        alt="ImpStack"
         className="w-[100px- mx-auto block h-[100px]"
       />
-      <h1 className="text-center text-2xl font-bold">Rickbait</h1>
+      <h1 className="text-center text-2xl font-bold">ImpStack</h1>
     </div>
   );
 }
