@@ -17,7 +17,7 @@ export default function Home({ loaderData }: Route.ComponentProps) {
   return (
     <div>
       <img
-        src={$aicon("/images/rickbait-300.webp")}
+        src={$aicon("/images/imp-logo-4-300.webp")}
         alt="ImpStack"
         className="w-[100px- mx-auto block h-[100px]"
       />
