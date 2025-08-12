@@ -1,6 +1,7 @@
-import type { Route } from "./+types/01";
 import { $aicon } from "~/util/aicons";
+import type { Route } from "./+types/01";
 
+// biome-ignore lint/correctness/noEmptyPattern: <suppress>
 export function meta({}: Route.MetaArgs) {
   return [
     { title: "ImpStack" },
@@ -12,7 +13,7 @@ export function loader({ context }: Route.LoaderArgs) {
   return { message: context.VALUE_FROM_EXPRESS };
 }
 
-export default function Home({ loaderData }: Route.ComponentProps) {
+export default function Page01({ loaderData }: Route.ComponentProps) {
   return (
     <div>
       <img
