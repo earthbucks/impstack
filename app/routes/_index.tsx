@@ -19,7 +19,7 @@ export default function Home({ loaderData }: Route.ComponentProps) {
       <img
         src={$aicon("/images/imp-logo-4-300.webp")}
         alt="ImpStack"
-        className="w-[100px- mx-auto block h-[100px]"
+        className="w-[100px- m-4 mx-auto block h-[100px]"
       />
       <h1 className="text-center text-2xl font-bold">ImpStack</h1>
     </div>
